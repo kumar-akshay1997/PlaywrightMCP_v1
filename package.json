@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-     "test:regression": "playwright test --grep='@regression' --headed --project=chromium"
+     "test:regression": "playwright test --grep @regression --headed --project=chromium"
     },
   "keywords": [],
   "author": "",
